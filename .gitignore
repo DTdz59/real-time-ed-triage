@@ -1,0 +1,23 @@
+# Môi trường ảo Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dữ liệu dung lượng lớn (GitHub giới hạn 100MB)
+# Chỉ upload sample_dataset.csv, BỎ QUA dataset.csv gốc
+data/dataset.csv
+data/*.rdata
+data/5v_cleandf.rdata/
+
+# Tệp hệ thống và tạm thời
+.DS_Store
+scratch/
+.gemini/
+catboost_info/
+*.log
+MauBaocao_content.txt
+
+# Biến môi trường
+.env
