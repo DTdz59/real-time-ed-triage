@@ -89,3 +89,4 @@ docker-compose down
 
 ---
 *Dự án là minh chứng cho sự kết hợp hoàn hảo giữa Kiến thức Y Khoa (Domain Knowledge) và Kỹ nghệ Dữ liệu (Data Engineering) hiện đại.*
+> Tai lieu cap nhat moi cho nhom: xem `docs/CURRENT_SYSTEM_FEATURES.md` de nam cac tinh nang da nang cap, cach chay, API, va luong demo hien tai.
